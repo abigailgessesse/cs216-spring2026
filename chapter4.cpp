@@ -1,3 +1,7 @@
+// Name: Abigail Gessesse
+// Description: Hotel Cost Calculator
+// Date: February 26, 2026
+
 #include <iostream>
 using namespace std;
 
